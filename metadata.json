@@ -1,0 +1,7 @@
+{
+  "name": "IppoTracker 60",
+  "description": "A high-performance training app for fat loss and stamina, focusing on simple workouts, budget nutrition, and mandatory daily distance tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
